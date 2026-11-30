@@ -1,0 +1,17 @@
+id: 6c0ea8a3-f8fc-4ced-a6b3-35ace2b87f6f
+name: Zscaler
+description: >-
+  Zscaler is a cloud security company. Its Zero Trust Exchange platform sits
+  inline on user, workload and device connections to provide zero trust
+  access, data security and security operations services.
+imageUrl: https://cdn.auditmation.io/logos/zscaler.svg
+logo: https://cdn.auditmation.io/logos/zscaler.svg
+code: zscaler
+type: vendor
+ownerId: 00000000-0000-0000-0000-000000000000
+status: active
+url: https://www.zscaler.com/
+tags: []
+aliases: []
+cpeVendors:
+  - zscaler
