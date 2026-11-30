@@ -1,0 +1,20 @@
+id: 237c3f45-ab08-420d-b2e0-9c2301697052
+name: Invicti Security
+description: >-
+  Invicti Security is an application security company. Its platform combines
+  dynamic application security testing (DAST), API security testing and
+  application security posture management (ASPM) to help organizations find,
+  prioritize and fix application risk.
+imageUrl: https://cdn.auditmation.io/logos/invicti.jpg
+logo: https://cdn.auditmation.io/logos/invicti.jpg
+code: invicti
+type: vendor
+ownerId: 00000000-0000-0000-0000-000000000000
+status: active
+url: https://www.invicti.com/
+tags: []
+aliases:
+  - Invicti
+  - Netsparker
+cpeVendors:
+  - invicti
