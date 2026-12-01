@@ -1,15 +1,26 @@
 # GoCo
 
-GoCo is an all-in-one HR software provider for small and midsize businesses.
+Vendor package for **GoCo** in the ZeroBias catalog. GoCo is an all-in-one HR software provider for small and midsize businesses.
 
 ## What they offer
 
-- **HR management:** employee records, digital onboarding and document
-  management.
-- **Benefits administration:** benefits enrollment and administration.
-- **Payroll and compliance:** payroll and tools for HR compliance tasks.
+| Offering | What it is |
+|---|---|
+| HR management | Employee records, digital onboarding and document management. |
+| Benefits administration | Benefits enrollment and administration. |
+| Payroll and compliance | Payroll and tools for HR compliance tasks. |
 
 ## Official resources
 
-- Website: https://www.goco.io/
-- Help Center: https://help.goco.io/
+| Resource | Link |
+|---|---|
+| Website | https://www.goco.io/ |
+| Help Center | https://help.goco.io/ |
+
+## Package
+
+| | |
+|---|---|
+| npm | `@zerobias-org/vendor-goco` |
+| Package code | `goco` |
+| Files | `index.yml` (vendor metadata), `logo.svg` |

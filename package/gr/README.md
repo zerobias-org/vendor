@@ -1,16 +1,25 @@
 # Greece
 
-Greece is a European Union member state. This vendor entry represents the
-Greek government and its national regulators.
+Vendor package for **Greece** in the ZeroBias catalog. Greece is a European Union member state. This vendor entry represents the Greek government and its national regulators.
 
 ## What they offer
 
-- **Data protection:** the Hellenic Data Protection Authority supervises GDPR
-  compliance.
-- **Cybersecurity:** the National Cybersecurity Authority sets the national
-  cybersecurity strategy.
+| Offering | What it is |
+|---|---|
+| Data protection | The Hellenic Data Protection Authority supervises GDPR compliance. |
+| Cybersecurity | The National Cybersecurity Authority sets the national cybersecurity strategy. |
 
 ## Official resources
 
-- Hellenic Data Protection Authority: https://www.dpa.gr/
-- National Cybersecurity Authority: https://www.cyber.gov.gr/
+| Resource | Link |
+|---|---|
+| Hellenic Data Protection Authority | https://www.dpa.gr/ |
+| National Cybersecurity Authority | https://www.cyber.gov.gr/ |
+
+## Package
+
+| | |
+|---|---|
+| npm | `@zerobias-org/vendor-gr` |
+| Package code | `gr` |
+| Files | `index.yml` (vendor metadata), `logo.svg` |
