@@ -1,20 +1,29 @@
 # Twilio
 
-Twilio Inc. is a cloud communications company headquartered in San
-Francisco, California. Developers use its APIs to add messaging, voice,
-email and identity verification to applications.
+Vendor package for **Twilio** in the ZeroBias catalog. Twilio Inc. is a cloud communications company headquartered in San Francisco, California. Developers use its APIs to add messaging, voice, email and identity verification to applications.
 
 ## What they offer
 
-- **Messaging:** APIs for SMS, MMS, WhatsApp and other messaging channels.
-- **Voice and video:** programmable voice calling and related services.
-- **Email (SendGrid):** email delivery API and marketing email.
-- **Verify:** user verification and one-time passcodes.
-- **Segment:** customer data platform for collecting and routing customer
-  data.
+| Offering | What it is |
+|---|---|
+| Messaging | APIs for SMS, MMS, WhatsApp and other messaging channels. |
+| Voice and video | Programmable voice calling and related services. |
+| Email (SendGrid) | Email delivery API and marketing email. |
+| Verify | User verification and one-time passcodes. |
+| Segment | Customer data platform for collecting and routing customer data. |
 
 ## Official resources
 
-- Website: https://www.twilio.com/
-- Documentation: https://www.twilio.com/docs
-- Trust center: https://www.twilio.com/en-us/trust-center
+| Resource | Link |
+|---|---|
+| Website | https://www.twilio.com/ |
+| Documentation | https://www.twilio.com/docs |
+| Trust center | https://www.twilio.com/en-us/trust-center |
+
+## Package
+
+| | |
+|---|---|
+| npm | `@zerobias-org/vendor-twilio` |
+| Package code | `twilio` |
+| Files | `index.yml` (vendor metadata), `logo.svg` |
