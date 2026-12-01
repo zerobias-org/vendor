@@ -1,0 +1,17 @@
+id: 396a632e-f6e5-400c-b462-1cebbc822c5f
+name: Acre Security
+description: >-
+  Acre Security is a physical security company. It offers cloud and
+  on-premises access control, intrusion detection and identity products,
+  including the Access It! access control platform.
+imageUrl: https://cdn.auditmation.io/logos/acresecurity.png
+logo: https://cdn.auditmation.io/logos/acresecurity.png
+code: acresecurity
+type: vendor
+ownerId: 00000000-0000-0000-0000-000000000000
+status: active
+url: https://www.acresecurity.com/
+tags: []
+aliases:
+  - ACRE
+cpeVendors: []
