@@ -1,9 +1,7 @@
 id: 2b6e2683-7202-4c8a-8e06-eb2402cb5c47
 name: LevelBlue
 description: >-
-  LevelBlue is a managed security services provider. It offers managed
-  detection and response, incident response, cyber advisory and threat
-  intelligence services, including the SpiderLabs research team.
+  LevelBlue is a managed security services provider. It offers managed detection and response, incident response, cyber advisory and threat intelligence services, including the SpiderLabs research team.
 imageUrl: https://cdn.auditmation.io/logos/levelblue.svg
 logo: https://cdn.auditmation.io/logos/levelblue.svg
 code: levelblue
