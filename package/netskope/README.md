@@ -1,18 +1,26 @@
 # Netskope
 
-Netskope is a cybersecurity company headquartered in Santa Clara,
-California. It provides cloud-delivered security and networking
-(SASE/SSE) for cloud, web, private applications and AI.
+Vendor package for **Netskope** in the ZeroBias catalog. Netskope is a cybersecurity company headquartered in Santa Clara, California. It provides cloud-delivered security and networking (SASE/SSE) for cloud, web, private applications and AI.
 
 ## What they offer
 
-- **Security service edge (SSE):** secure web gateway, cloud access
-  security broker (CASB) and zero trust network access (ZTNA).
-- **Data protection:** data loss prevention across cloud, web and AI
-  apps.
-- **SD-WAN:** networking as part of a SASE architecture.
+| Offering | What it is |
+|---|---|
+| Security service edge (SSE) | Secure web gateway, cloud access security broker (CASB) and zero trust network access (ZTNA). |
+| Data protection | Data loss prevention across cloud, web and AI apps. |
+| SD-WAN | Networking as part of a SASE architecture. |
 
 ## Official resources
 
-- Website: https://www.netskope.com/
-- Documentation: https://docs.netskope.com/
+| Resource | Link |
+|---|---|
+| Website | https://www.netskope.com/ |
+| Documentation | https://docs.netskope.com/ |
+
+## Package
+
+| | |
+|---|---|
+| npm | `@zerobias-org/vendor-netskope` |
+| Package code | `netskope` |
+| Files | `index.yml` (vendor metadata), `logo.svg` |

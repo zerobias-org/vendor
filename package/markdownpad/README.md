@@ -1,13 +1,24 @@
 # MarkdownPad
 
-MarkdownPad is a Markdown editor for Windows. It shows a live preview of
-the rendered document while you write.
+Vendor package for **MarkdownPad** in the ZeroBias catalog. MarkdownPad is a Markdown editor for Windows. It shows a live preview of the rendered document while you write.
 
 ## What they offer
 
-- **Markdown editing:** a Windows desktop editor with live HTML preview.
-- **Editions:** a free edition and a paid Pro edition.
+| Offering | What it is |
+|---|---|
+| Markdown editing | A Windows desktop editor with live HTML preview. |
+| Editions | A free edition and a paid Pro edition. |
 
 ## Official resources
 
-- Website: https://markdownpad.com/
+| Resource | Link |
+|---|---|
+| Website | https://markdownpad.com/ |
+
+## Package
+
+| | |
+|---|---|
+| npm | `@zerobias-org/vendor-markdownpad` |
+| Package code | `markdownpad` |
+| Files | `index.yml` (vendor metadata) |

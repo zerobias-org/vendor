@@ -1,19 +1,26 @@
 # OffSec
 
-OffSec (Offensive Security) is a cybersecurity training and
-certification company focused on hands-on, offensive security skills.
-It also maintains Kali Linux.
+Vendor package for **OffSec** in the ZeroBias catalog. OffSec (Offensive Security) is a cybersecurity training and certification company focused on hands-on, offensive security skills. It also maintains Kali Linux.
 
 ## What they offer
 
-- **Certifications:** OSCP, OSEP, OSWE, OSED and other hands-on
-  certifications.
-- **Training:** courses and labs for penetration testing, defense and
-  secure development.
-- **Kali Linux:** an open-source Linux distribution for penetration
-  testing.
+| Offering | What it is |
+|---|---|
+| Certifications | OSCP, OSEP, OSWE, OSED and other hands-on certifications. |
+| Training | Courses and labs for penetration testing, defense and secure development. |
+| Kali Linux | An open-source Linux distribution for penetration testing. |
 
 ## Official resources
 
-- Website: https://www.offsec.com/
-- Kali Linux: https://www.kali.org/
+| Resource | Link |
+|---|---|
+| Website | https://www.offsec.com/ |
+| Kali Linux | https://www.kali.org/ |
+
+## Package
+
+| | |
+|---|---|
+| npm | `@zerobias-org/vendor-offsec` |
+| Package code | `offsec` |
+| Files | `index.yml` (vendor metadata), `logo.svg` |

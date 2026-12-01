@@ -1,18 +1,26 @@
 # MetricStream
 
-MetricStream is a governance, risk and compliance (GRC) software
-company. Its platform helps organizations automate enterprise-wide GRC
-programs.
+Vendor package for **MetricStream** in the ZeroBias catalog. MetricStream is a governance, risk and compliance (GRC) software company. Its platform helps organizations automate enterprise-wide GRC programs.
 
 ## What they offer
 
-- **Enterprise and operational risk management:** risk identification,
-  assessment and monitoring.
-- **Compliance management:** regulatory and policy compliance.
-- **Internal audit:** audit planning and execution.
-- **IT and cyber risk:** IT risk, third-party risk and cyber
-  compliance.
+| Offering | What it is |
+|---|---|
+| Enterprise and operational risk management | Risk identification, assessment and monitoring. |
+| Compliance management | Regulatory and policy compliance. |
+| Internal audit | Audit planning and execution. |
+| IT and cyber risk | IT risk, third-party risk and cyber compliance. |
 
 ## Official resources
 
-- Website: https://www.metricstream.com/
+| Resource | Link |
+|---|---|
+| Website | https://www.metricstream.com/ |
+
+## Package
+
+| | |
+|---|---|
+| npm | `@zerobias-org/vendor-metricstream` |
+| Package code | `metricstream` |
+| Files | `index.yml` (vendor metadata), `logo.svg` |

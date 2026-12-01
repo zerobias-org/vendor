@@ -1,17 +1,26 @@
 # NordLayer
 
-NordLayer is a network security platform for businesses from Nord
-Security, the company behind NordVPN.
+Vendor package for **NordLayer** in the ZeroBias catalog. NordLayer is a network security platform for businesses from Nord Security, the company behind NordVPN.
 
 ## What they offer
 
-- **Secure remote access:** business VPN and zero trust network access.
-- **Network security:** threat protection and access controls for
-  teams.
-- **Management:** centralized administration of users, gateways and
-  policies.
+| Offering | What it is |
+|---|---|
+| Secure remote access | Business VPN and zero trust network access. |
+| Network security | Threat protection and access controls for teams. |
+| Management | Centralized administration of users, gateways and policies. |
 
 ## Official resources
 
-- Website: https://nordlayer.com/
-- Nord Security: https://nordsecurity.com/
+| Resource | Link |
+|---|---|
+| Website | https://nordlayer.com/ |
+| Nord Security | https://nordsecurity.com/ |
+
+## Package
+
+| | |
+|---|---|
+| npm | `@zerobias-org/vendor-nordlayer` |
+| Package code | `nordlayer` |
+| Files | `index.yml` (vendor metadata), `logo.svg` |
