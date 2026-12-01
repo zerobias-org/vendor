@@ -1,10 +1,7 @@
 id: 75312016-6cd3-4535-a623-22b39f6ed119
 name: Lynx Software Technologies
 description: >-
-  Lynx Software Technologies, which does business as Lynx, builds safety- and
-  security-certifiable software platforms for mission-critical edge systems,
-  including the LYNX MOSA.ic framework, the LynxOS-178 RTOS and the LynxSecure
-  hypervisor, as well as embedded Linux and vulnerability management tools.
+  Lynx Software Technologies, which does business as Lynx, builds safety- and security-certifiable software platforms for mission-critical edge systems, including the LYNX MOSA.ic framework, the LynxOS-178 RTOS and the LynxSecure hypervisor, as well as embedded Linux and vulnerability management tools.
 imageUrl: https://cdn.auditmation.io/logos/lynx.svg
 logo: https://cdn.auditmation.io/logos/lynx.svg
 code: lynx

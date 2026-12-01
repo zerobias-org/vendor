@@ -1,10 +1,7 @@
 id: 8f048189-ce26-4a53-9331-5a3ed92493be
 name: Checkmarx
 description: >-
-  Checkmarx is an application security company. Its Checkmarx One platform
-  combines static and dynamic testing, software composition analysis, supply
-  chain, API, container and infrastructure-as-code security with application
-  security posture management (ASPM) and AI agents.
+  Checkmarx is an application security company. Its Checkmarx One platform combines static and dynamic testing, software composition analysis, supply chain, API, container and infrastructure-as-code security with application security posture management (ASPM) and AI agents.
 imageUrl: https://cdn.auditmation.io/logos/checkmarx.svg
 logo: https://cdn.auditmation.io/logos/checkmarx.svg
 code: checkmarx
