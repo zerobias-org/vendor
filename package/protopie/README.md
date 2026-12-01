@@ -1,14 +1,25 @@
 # ProtoPie
 
-ProtoPie is a prototyping platform for designing and testing realistic,
-interactive prototypes of apps and digital products.
+Vendor package for **ProtoPie** in the ZeroBias catalog. ProtoPie is a prototyping platform for designing and testing realistic, interactive prototypes of apps and digital products.
 
 ## What they offer
 
-- **Interactive prototyping:** high-fidelity interactions without code.
-- **Handoff:** specifications that developers can use to implement designs.
+| Offering | What it is |
+|---|---|
+| Interactive prototyping | high-fidelity interactions without code. |
+| Handoff | Specifications that developers can use to implement designs. |
 
 ## Official resources
 
-- Website: https://www.protopie.io/
-- Learning resources: https://www.protopie.io/learn
+| Resource | Link |
+|---|---|
+| Website | https://www.protopie.io/ |
+| Learning resources | https://www.protopie.io/learn |
+
+## Package
+
+| | |
+|---|---|
+| npm | `@zerobias-org/vendor-protopie` |
+| Package code | `protopie` |
+| Files | `index.yml` (vendor metadata), `logo.svg` |

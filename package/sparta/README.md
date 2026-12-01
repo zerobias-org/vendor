@@ -1,14 +1,24 @@
 # SPARTA
 
-SPARTA (Space Attack Research and Tactic Analysis) is a framework created by
-The Aerospace Corporation to describe tactics, techniques and procedures used
-against spacecraft.
+Vendor package for **SPARTA** in the ZeroBias catalog. SPARTA (Space Attack Research and Tactic Analysis) is a framework created by The Aerospace Corporation to describe tactics, techniques and procedures used against spacecraft.
 
 ## What they offer
 
-- **SPARTA matrix:** a catalog of space-cyber tactics and techniques.
-- **Countermeasures:** defensive measures mapped to techniques.
+| Offering | What it is |
+|---|---|
+| SPARTA matrix | A catalog of space-cyber tactics and techniques. |
+| Countermeasures | Defensive measures mapped to techniques. |
 
 ## Official resources
 
-- Website: https://sparta.aerospace.org/
+| Resource | Link |
+|---|---|
+| Website | https://sparta.aerospace.org/ |
+
+## Package
+
+| | |
+|---|---|
+| npm | `@zerobias-org/vendor-sparta` |
+| Package code | `sparta` |
+| Files | `index.yml` (vendor metadata), `logo.png` |

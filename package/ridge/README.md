@@ -1,14 +1,24 @@
 # Ridge Security
 
-Ridge Security is a cybersecurity company focused on offensive security and
-security validation for continuous threat exposure management (CTEM).
+Vendor package for **Ridge Security** in the ZeroBias catalog. Ridge Security is a cybersecurity company focused on offensive security and security validation for continuous threat exposure management (CTEM).
 
 ## What they offer
 
-- **RidgeBot:** automated penetration testing and security validation.
-- **Exposure management:** prioritization of exploitable risks across the
-  attack surface.
+| Offering | What it is |
+|---|---|
+| RidgeBot | Automated penetration testing and security validation. |
+| Exposure management | Prioritization of exploitable risks across the attack surface. |
 
 ## Official resources
 
-- Website: https://ridgesecurity.ai/
+| Resource | Link |
+|---|---|
+| Website | https://ridgesecurity.ai/ |
+
+## Package
+
+| | |
+|---|---|
+| npm | `@zerobias-org/vendor-ridge` |
+| Package code | `ridge` |
+| Files | `index.yml` (vendor metadata), `logo.svg` |
