@@ -1,15 +1,25 @@
 # Blue Yonder
 
-Blue Yonder is a supply chain management software company headquartered in
-Scottsdale, Arizona. It is a subsidiary of Panasonic.
+Vendor package for **Blue Yonder** in the ZeroBias catalog. Blue Yonder is a supply chain management software company headquartered in Scottsdale, Arizona. It is a subsidiary of Panasonic.
 
 ## What they offer
 
-- **Supply chain planning:** demand and supply planning.
-- **Warehouse and logistics:** warehouse management and transportation
-  management.
-- **Commerce and retail:** order management and merchandising.
+| Offering | What it is |
+|---|---|
+| Supply chain planning | Demand and supply planning. |
+| Warehouse and logistics | Warehouse management and transportation management. |
+| Commerce and retail | Order management and merchandising. |
 
 ## Official resources
 
-- Website: https://blueyonder.com/
+| Resource | Link |
+|---|---|
+| Website | https://blueyonder.com/ |
+
+## Package
+
+| | |
+|---|---|
+| npm | `@zerobias-org/vendor-blueyonder` |
+| Package code | `blueyonder` |
+| Files | `index.yml` (vendor metadata) |

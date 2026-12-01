@@ -1,16 +1,25 @@
 # Apptio
 
-Apptio is a software company that provides technology business management
-(TBM) and IT financial management software. It is an IBM company.
+Vendor package for **Apptio** in the ZeroBias catalog. Apptio is a software company that provides technology business management (TBM) and IT financial management software. It is an IBM company.
 
 ## What they offer
 
-- **IT financial management:** cost transparency and planning for IT spend.
-- **Cloud financial management (FinOps):** cloud cost management and
-  optimization (Cloudability).
-- **Strategic portfolio management:** investment planning and agile portfolio
-  management (Targetprocess).
+| Offering | What it is |
+|---|---|
+| IT financial management | Cost transparency and planning for IT spend. |
+| Cloud financial management (FinOps) | Cloud cost management and optimization (Cloudability). |
+| Strategic portfolio management | Investment planning and agile portfolio management (Targetprocess). |
 
 ## Official resources
 
-- Website: https://www.apptio.com/
+| Resource | Link |
+|---|---|
+| Website | https://www.apptio.com/ |
+
+## Package
+
+| | |
+|---|---|
+| npm | `@zerobias-org/vendor-apptio` |
+| Package code | `apptio` |
+| Files | `index.yml` (vendor metadata), `logo.svg` |

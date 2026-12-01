@@ -1,14 +1,25 @@
 # Beanstalk
 
-Beanstalk is a hosted code workflow service for teams and individuals to host,
-review and deploy code.
+Vendor package for **Beanstalk** in the ZeroBias catalog. Beanstalk is a hosted code workflow service for teams and individuals to host, review and deploy code.
 
 ## What they offer
 
-- **Code hosting:** hosted Git and Subversion repositories.
-- **Code review:** review workflow for changes.
-- **Deployments:** automated deployments to servers and environments.
+| Offering | What it is |
+|---|---|
+| Code hosting | Hosted Git and Subversion repositories. |
+| Code review | Review workflow for changes. |
+| Deployments | Automated deployments to servers and environments. |
 
 ## Official resources
 
-- Website: https://beanstalkapp.com/
+| Resource | Link |
+|---|---|
+| Website | https://beanstalkapp.com/ |
+
+## Package
+
+| | |
+|---|---|
+| npm | `@zerobias-org/vendor-beanstalk` |
+| Package code | `beanstalk` |
+| Files | `index.yml` (vendor metadata) |

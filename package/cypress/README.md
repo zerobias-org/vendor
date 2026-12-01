@@ -1,17 +1,26 @@
 # Cypress
 
-Cypress.io, Inc. makes Cypress, an open-source JavaScript testing framework
-for web applications.
+Vendor package for **Cypress** in the ZeroBias catalog. Cypress.io, Inc. makes Cypress, an open-source JavaScript testing framework for web applications.
 
 ## What they offer
 
-- **Cypress App:** open-source end-to-end and component testing in the
-  browser.
-- **Cypress Cloud:** test recording, analytics, parallelization and flake
-  detection.
+| Offering | What it is |
+|---|---|
+| Cypress App | open-source end-to-end and component testing in the browser. |
+| Cypress Cloud | Test recording, analytics, parallelization and flake detection. |
 
 ## Official resources
 
-- Website: https://www.cypress.io/
-- Documentation: https://docs.cypress.io/
-- Source code: https://github.com/cypress-io/cypress
+| Resource | Link |
+|---|---|
+| Website | https://www.cypress.io/ |
+| Documentation | https://docs.cypress.io/ |
+| Source code | https://github.com/cypress-io/cypress |
+
+## Package
+
+| | |
+|---|---|
+| npm | `@zerobias-org/vendor-cypress` |
+| Package code | `cypress` |
+| Files | `index.yml` (vendor metadata), `logo.svg` |
