@@ -1,0 +1,30 @@
+{
+  "name": "@zerobias-org/vendor-planview",
+  "version": "1.0.0",
+  "description": "Vendor package for Planview",
+  "author": "team@zerobias.com",
+  "license": "ISC",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git@github.com:zerobias-org/vendor.git",
+    "directory": "package/planview/"
+  },
+  "scripts": {
+    "correct:deps": "tsx ../../scripts/correctDeps.ts"
+  },
+  "publishConfig": {
+    "registry": "https://pkg.zerobias.org"
+  },
+  "files": [
+    "index.yml",
+    "logo.*",
+    "npm-shrinkwrap.json"
+  ],
+  "zerobias": {
+    "dataloader-version": "1.0.0",
+    "import-artifact": "vendor",
+    "package": "planview",
+    "documentation": "README.md"
+  }
+}

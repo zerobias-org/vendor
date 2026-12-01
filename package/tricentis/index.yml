@@ -1,0 +1,17 @@
+id: d6ba4f55-0aa3-4c54-8dc1-878a84661b0a
+name: Tricentis
+description: >-
+  Tricentis is a software testing and quality engineering company. It offers
+  AI-powered test automation, test management, performance testing and quality
+  intelligence products, including Tosca, qTest, NeoLoad, Testim and SeaLights.
+imageUrl: https://cdn.auditmation.io/logos/tricentis.svg
+logo: https://cdn.auditmation.io/logos/tricentis.svg
+code: tricentis
+type: vendor
+ownerId: 00000000-0000-0000-0000-000000000000
+status: active
+url: https://www.tricentis.com/
+tags: []
+aliases: []
+cpeVendors:
+  - tricentis
