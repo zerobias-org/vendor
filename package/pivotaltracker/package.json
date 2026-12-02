@@ -21,6 +21,7 @@
   "zerobias": {
     "dataloader-version": "1.0.0",
     "import-artifact": "vendor",
-    "package": "pivotaltracker"
+    "package": "pivotaltracker",
+    "documentation": "README.md"
   }
 }
