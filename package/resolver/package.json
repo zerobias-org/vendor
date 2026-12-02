@@ -21,6 +21,7 @@
   "zerobias": {
     "dataloader-version": "1.0.0",
     "import-artifact": "vendor",
-    "package": "resolver"
+    "package": "resolver",
+    "documentation": "README.md"
   }
 }
