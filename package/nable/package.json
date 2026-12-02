@@ -21,6 +21,7 @@
   "zerobias": {
     "dataloader-version": "1.0.0",
     "import-artifact": "vendor",
-    "package": "nable"
+    "package": "nable",
+    "documentation": "README.md"
   }
 }
