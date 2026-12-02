@@ -21,6 +21,7 @@
   "zerobias": {
     "dataloader-version": "1.0.0",
     "import-artifact": "vendor",
-    "package": "justworks"
+    "package": "justworks",
+    "documentation": "README.md"
   }
 }
