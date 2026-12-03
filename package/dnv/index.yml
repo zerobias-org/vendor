@@ -1,0 +1,15 @@
+id: 8934e0f9-2f90-498c-bd36-194e5541d286
+name: DNV
+description: Independent assurance and risk management company whose services include certification, ship classification and hospital accreditation (NIAHO).
+imageUrl: https://cdn.auditmation.io/logos/dnv.png
+logo: https://cdn.auditmation.io/logos/dnv.png
+code: dnv
+type: vendor
+ownerId: 00000000-0000-0000-0000-000000000000
+status: active
+url: https://www.dnv.com/
+tags: []
+aliases:
+  - Det Norske Veritas
+  - DNV GL
+cpeVendors: []
