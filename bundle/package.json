@@ -1,6 +1,6 @@
 {
   "name": "@zerobias-org/vendor-bundle",
-  "version": "1.0.37",
+  "version": "1.0.38",
   "description": "All installable vendors",
   "author": "team@auditmation.io",
   "license": "ISC",
@@ -135,6 +135,7 @@
     "@zerobias-org/vendor-discord": "2.0.2",
     "@zerobias-org/vendor-dk": "2.0.2",
     "@zerobias-org/vendor-dnsimple": "2.0.2",
+    "@zerobias-org/vendor-dnv": "1.0.0",
     "@zerobias-org/vendor-docker": "2.0.2",
     "@zerobias-org/vendor-document360": "2.0.2",
     "@zerobias-org/vendor-dod": "1.0.2",
