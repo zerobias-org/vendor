@@ -1,0 +1,16 @@
+id: e71ae092-54fc-4dee-b69e-5e86938f3d6d
+name: Tailscale
+description: >-
+  Tailscale Inc., the company behind Tailscale, a WireGuard-based mesh VPN and secure networking service.
+imageUrl: https://cdn.auditmation.io/logos/tailscale.svg
+logo: https://cdn.auditmation.io/logos/tailscale.svg
+code: tailscale
+type: vendor
+ownerId: 00000000-0000-0000-0000-000000000000
+status: active
+url: https://tailscale.com
+tags: []
+aliases:
+  - Tailscale Inc.
+cpeVendors:
+  - tailscale
