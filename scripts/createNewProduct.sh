@@ -18,7 +18,14 @@ cp -r "$BASE_DIR"/../templates/. "$BASE_DIR/../$FOLDER_PATH"
 
 sed -i.bak "s/{code}/$FOLDER_NAME/g" "$BASE_DIR/../$FOLDER_PATH/package.json"
 
-UUID=$(uuidgen | tr '[:upper:]' '[:lower:]')
+# uuidgen is not installed everywhere (e.g. minimal containers): fall back to
+# the kernel's UUID v4 source, and fail loudly rather than write an empty id.
+if command -v uuidgen >/dev/null 2>&1; then
+  UUID=$(uuidgen | tr '[:upper:]' '[:lower:]')
+else
+  UUID=$(cat /proc/sys/kernel/random/uuid)
+fi
+[ -n "$UUID" ] || { echo "ERROR: could not generate a UUID" >&2; exit 1; }
 sed -i.bak "s/{id}/$UUID/g" "$BASE_DIR/../$FOLDER_PATH/index.yml"
 sed -i.bak "s/{code}/$FOLDER_NAME/g" "$BASE_DIR/../$FOLDER_PATH/index.yml"
 rm -f "$BASE_DIR/../$FOLDER_PATH/package.json.bak" "$BASE_DIR/../$FOLDER_PATH/index.yml.bak"
