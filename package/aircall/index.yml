@@ -1,0 +1,15 @@
+id: 1d64418f-f58c-4d27-aebb-ca6ecf9b3371
+name: Aircall
+description: >-
+  Aircall is a cloud-based phone system and call center software provider offering business voice, call routing, and CRM integrations.
+imageUrl: https://cdn.auditmation.io/logos/aircall.svg
+logo: https://cdn.auditmation.io/logos/aircall.svg
+code: aircall
+type: vendor
+ownerId: 00000000-0000-0000-0000-000000000000
+status: active
+url: https://aircall.io/
+tags: []
+aliases:
+  - Aircall.io
+cpeVendors: []
