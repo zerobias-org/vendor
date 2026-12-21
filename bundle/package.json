@@ -1,6 +1,6 @@
 {
   "name": "@zerobias-org/vendor-bundle",
-  "version": "1.0.41",
+  "version": "1.0.42",
   "description": "All installable vendors",
   "author": "team@auditmation.io",
   "license": "ISC",
@@ -29,6 +29,7 @@
     "@zerobias-org/vendor-aicoder": "2.0.2",
     "@zerobias-org/vendor-aicpa": "2.0.2",
     "@zerobias-org/vendor-aikido": "2.0.2",
+    "@zerobias-org/vendor-aircall": "1.0.0",
     "@zerobias-org/vendor-aiuc": "2.0.2",
     "@zerobias-org/vendor-aiven": "2.0.2",
     "@zerobias-org/vendor-akamai": "2.0.2",
