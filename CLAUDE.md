@@ -118,7 +118,8 @@ the org). If one is missing: **install it or wait — never work around it**
 The content SDLC (the skill owns the details — don't restate them here):
 
 1. scaffold → `zbb --slot <slot> gate` (never bare `./gradlew`) → commit `gate-stamp.json`
-2. **Catalog package** (default): PR → base **`dev`**, no `zerobias.orgId`.
+2. **Catalog package** (default): PR → the merge target
+   (the task's `mergeTarget`, else `main`), no `zerobias.orgId`.
 3. **Org-only package** (`zerobias.orgId` set): `publishOrg` → load into that
    org → verify → 🙋 explicit user sign-off.
 
@@ -127,7 +128,7 @@ content type, not something specific to vendors. See the dataloader's
 `docs/STABLE_IDS.md` ("Declared-owner validation", "Promotion").
 
 **No ZeroBias org?** (external contributors): stop after the gate and open
-the PR against `dev`. See [CONTRIBUTING.md](CONTRIBUTING.md).
+the PR against the merge target. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ### Key APIs (zb MCP)
 
