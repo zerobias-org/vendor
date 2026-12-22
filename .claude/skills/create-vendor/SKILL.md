@@ -2,7 +2,7 @@
 name: create-vendor
 description: >-
   Create a new vendor package and take it through the content SDLC. A
-  catalog vendor (the default) goes scaffold → gradle gate → PR to dev. An
+  catalog vendor (the default) goes scaffold → gradle gate → PR. An
   org-only vendor (zerobias.orgId set, privately owned by one org) goes
   scaffold → gate → publishOrg + org load → user verifies the org artifact.
   USE THIS when the user says "add vendor X", "I need a new vendor for Y",
@@ -34,12 +34,12 @@ every row it loads is privately owned by that org. For this vendor:
 ```
 Phase 0 prerequisites (hard gate — /prerequisites must report READY)
 Phase 1 resolve + existence check
-Phase 2 branch (from dev)
+Phase 2 branch (from the merge target)
 Phase 3 scaffold + author content   ← orgId ONLY for an org-only vendor
 Phase 4 gate                        ← git add BEFORE gating
 Phase 5 publishOrg + org load       ← org-only vendor only
 Phase 6 user verifies org artifact  ← org-only vendor only; 🙋 sign-off
-Phase 7 PR --base dev               ← catalog vendor
+Phase 7 PR to the merge target      ← catalog vendor
 ```
 
 **Modes.** Default is **request-driven**: the user names a vendor; no
@@ -102,13 +102,13 @@ Also check locally: `ls package/ | grep <vendorCode>`. If the vendor exists
 
 ## Phase 2 — branch first (never commit on main)
 
+`<mergeTarget>` is the branch this work goes into: the ZeroBias task's
+`customFields.mergeTarget`, or `main` when there is no task or it is empty.
+
 ```bash
 git fetch origin
-git switch -c feat/vendor-<vendorCode> origin/dev
+git switch -c feat/vendor-<vendorCode> origin/<mergeTarget>
 ```
-
-Content PRs target **`dev`** (org convention: local → org → PR to dev →
-promotion toward main), so the branch is cut from `origin/dev`.
 
 ## Phase 3 — scaffold + author
 
@@ -341,7 +341,7 @@ catalog later is a promotion (dataloader `docs/STABLE_IDS.md`,
 "Promotion"), not deleting `orgId` — confirm with the user and platform
 before doing it.
 
-## Phase 7 — PR to dev (catalog vendor)
+## Phase 7 — PR to the merge target (catalog vendor)
 
 1. Confirm `package.json` has **no** `zerobias.orgId` and the committed
    `gate-stamp.json` is valid
@@ -354,10 +354,10 @@ git commit -m "feat(vendor-<vendorCode>): add <Vendor Name> vendor package"
 git push -u origin feat/vendor-<vendorCode>
 ```
 
-3. PR against **dev**:
+3. PR against `<mergeTarget>` (see Phase 2):
 
 ```bash
-gh pr create --base dev \
+gh pr create --base <mergeTarget> \
   --title "feat(vendor-<vendorCode>): add <Vendor Name>" \
   --body "…summary, validation checklist (gate ✓, gate-stamp committed ✓,
           no zerobias.orgId ✓), and anything needing SME review

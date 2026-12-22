@@ -48,13 +48,13 @@ You can validate everything except the platform load locally.
    expected in this lane; everything else must pass. The run writes
    `package/<code>/gate-stamp.json` — commit it.
 
-5. **PR against `dev`** (never `main`). Maintainers review before merge;
+5. **PR against `main`**. Maintainers review before merge;
    CI loads the vendor into the catalog after it merges.
 
 ## Lane 2 — ZeroBias platform users
 
 A **catalog** vendor (shared content, the usual case) follows the same flow
-as Lane 1: gate → PR against `dev`, with no `zerobias.orgId`. An
+as Lane 1: gate → PR against `main`, with no `zerobias.orgId`. An
 **org-only** vendor (`zerobias.orgId` set) is loaded into your org with
 `publishOrg` and verified there; it is not a PR to the shared catalog.
 `zerobias.orgId` declares the package's owner for every content type (see
@@ -69,7 +69,7 @@ the dataloader's `docs/STABLE_IDS.md`).
    ```
 
 2. In the session, say **"make vendor \<name\>"**. The skill
-   asks which kind it is and runs scaffold → gate → PR against `dev`
+   asks which kind it is and runs scaffold → gate → PR against `main`
    (catalog), or scaffold → gate → `publishOrg` → you verify the org
    artifact (org-only).
 
